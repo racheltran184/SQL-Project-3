@@ -1,0 +1,6 @@
+category,trading_days_before,trading_days_after,growth_pct,growth_per_day_pct,ly_trading_days_before,ly_trading_days_after,season_adjusted_pct,season_adjusted_per_day_pct
+baby food,181,180,3.2,3.8,,,,
+cat food,182,180,4.7,5.8,,,,
+ice cream,91,91,43.0,43.0,91.0,91.0,0.0,0.0
+coffee,181,181,-0.9,-0.9,,,,
+sunscreen,90,91,-52.5,-53.0,91.0,90.0,4.6,2.3

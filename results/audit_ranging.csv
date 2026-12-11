@@ -1,0 +1,16 @@
+store_group,category_id,min_products,max_products,stores
+base,C01,9,9,6
+budget,C01,7,7,5
+premium,C01,9,9,4
+base,C02,9,9,6
+budget,C02,8,8,5
+premium,C02,9,9,4
+base,C03,9,9,6
+budget,C03,7,7,5
+premium,C03,9,9,4
+base,C04,9,9,6
+budget,C04,8,8,5
+premium,C04,9,9,4
+base,C05,9,9,6
+budget,C05,7,7,5
+premium,C05,9,9,4

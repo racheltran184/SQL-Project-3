@@ -1,0 +1,6 @@
+category,review_date,weeks,sales_wk_before,sales_wk_after,sales_growth_pct,units_wk_before,units_wk_after,units_growth_pct,space_cm_before,space_cm_after,space_growth_pct,space_moved_pct
+baby food,2025-10-06,26,5839.0,6028.0,3.2,2785.0,2798.0,0.5,5090.0,5090.0,0.0,10.6
+cat food,2025-11-03,26,16421.0,17186.0,4.7,1957.0,1924.0,-1.7,8470.0,8470.0,0.0,19.0
+ice cream,2026-08-01,13,5953.0,8511.0,43.0,927.0,1319.0,42.3,6700.0,6700.0,0.0,17.6
+coffee,2025-07-07,26,17874.0,17717.0,-0.9,1856.0,1749.0,-5.8,6790.0,6790.0,0.0,17.2
+sunscreen,2026-04-06,13,17364.0,8254.0,-52.5,1552.0,732.0,-52.8,3330.0,3330.0,0.0,11.6

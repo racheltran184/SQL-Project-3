@@ -1,0 +1,157 @@
+wk,store,sales,index_vs_before
+-26,Joondalup,390.28,101.5
+-25,Joondalup,317.65,82.6
+-24,Joondalup,432.12,112.3
+-23,Joondalup,420.24,109.2
+-22,Joondalup,386.88,100.6
+-21,Joondalup,398.19,103.5
+-20,Joondalup,409.67,106.5
+-19,Joondalup,412.31,107.2
+-18,Joondalup,380.64,98.9
+-17,Joondalup,377.56,98.1
+-16,Joondalup,339.26,88.2
+-15,Joondalup,375.46,97.6
+-14,Joondalup,349.12,90.8
+-13,Joondalup,361.08,93.9
+-12,Joondalup,366.58,95.3
+-11,Joondalup,380.06,98.8
+-10,Joondalup,410.95,106.8
+-9,Joondalup,354.25,92.1
+-8,Joondalup,361.3,93.9
+-7,Joondalup,431.96,112.3
+-6,Joondalup,419.79,109.1
+-5,Joondalup,408.33,106.1
+-4,Joondalup,374.11,97.3
+-3,Joondalup,336.64,87.5
+-2,Joondalup,388.29,100.9
+-1,Joondalup,418.95,108.9
+0,Joondalup,329.23,85.6
+1,Joondalup,315.39,82.0
+2,Joondalup,383.89,99.8
+3,Joondalup,339.77,88.3
+4,Joondalup,380.82,99.0
+5,Joondalup,373.16,97.0
+6,Joondalup,399.07,103.7
+7,Joondalup,419.5,109.1
+8,Joondalup,399.83,103.9
+9,Joondalup,412.81,107.3
+10,Joondalup,363.36,94.5
+11,Joondalup,331.78,86.2
+12,Joondalup,423.49,110.1
+13,Joondalup,423.12,110.0
+14,Joondalup,431.15,112.1
+15,Joondalup,442.16,114.9
+16,Joondalup,380.12,98.8
+17,Joondalup,389.62,101.3
+18,Joondalup,410.36,106.7
+19,Joondalup,457.68,119.0
+20,Joondalup,388.08,100.9
+21,Joondalup,408.32,106.1
+22,Joondalup,367.44,95.5
+23,Joondalup,424.29,110.3
+24,Joondalup,451.79,117.4
+25,Joondalup,348.58,90.6
+-26,Other 13 stores,5251.81,101.7
+-25,Other 13 stores,4388.28,85.0
+-24,Other 13 stores,5086.8,98.5
+-23,Other 13 stores,5222.95,101.2
+-22,Other 13 stores,5251.62,101.7
+-21,Other 13 stores,5052.82,97.9
+-20,Other 13 stores,5212.43,101.0
+-19,Other 13 stores,5242.51,101.5
+-18,Other 13 stores,5234.48,101.4
+-17,Other 13 stores,5292.54,102.5
+-16,Other 13 stores,5054.07,97.9
+-15,Other 13 stores,5261.56,101.9
+-14,Other 13 stores,5279.3,102.3
+-13,Other 13 stores,5149.0,99.7
+-12,Other 13 stores,5326.82,103.2
+-11,Other 13 stores,5183.34,100.4
+-10,Other 13 stores,5243.81,101.6
+-9,Other 13 stores,5217.29,101.1
+-8,Other 13 stores,5190.67,100.5
+-7,Other 13 stores,5210.86,100.9
+-6,Other 13 stores,5182.42,100.4
+-5,Other 13 stores,5049.58,97.8
+-4,Other 13 stores,5111.79,99.0
+-3,Other 13 stores,5026.11,97.4
+-2,Other 13 stores,5040.98,97.6
+-1,Other 13 stores,5464.15,105.8
+0,Other 13 stores,5485.06,106.2
+1,Other 13 stores,5410.73,104.8
+2,Other 13 stores,5743.33,111.2
+3,Other 13 stores,5434.29,105.3
+4,Other 13 stores,5353.46,103.7
+5,Other 13 stores,5592.47,108.3
+6,Other 13 stores,5331.5,103.3
+7,Other 13 stores,5532.84,107.2
+8,Other 13 stores,5218.77,101.1
+9,Other 13 stores,5290.62,102.5
+10,Other 13 stores,5619.03,108.8
+11,Other 13 stores,4601.42,89.1
+12,Other 13 stores,5376.43,104.1
+13,Other 13 stores,5320.12,103.1
+14,Other 13 stores,5429.84,105.2
+15,Other 13 stores,5359.54,103.8
+16,Other 13 stores,5465.09,105.9
+17,Other 13 stores,5379.49,104.2
+18,Other 13 stores,5376.26,104.1
+19,Other 13 stores,5553.31,107.6
+20,Other 13 stores,5536.85,107.2
+21,Other 13 stores,5576.56,108.0
+22,Other 13 stores,5449.6,105.6
+23,Other 13 stores,5361.27,103.8
+24,Other 13 stores,5467.57,105.9
+25,Other 13 stores,4525.1,87.7
+-26,Toowoomba,267.12,91.5
+-25,Toowoomba,245.54,84.1
+-24,Toowoomba,342.74,117.4
+-23,Toowoomba,299.41,102.6
+-22,Toowoomba,303.72,104.1
+-21,Toowoomba,332.2,113.8
+-20,Toowoomba,347.04,118.9
+-19,Toowoomba,268.25,91.9
+-18,Toowoomba,265.87,91.1
+-17,Toowoomba,271.08,92.9
+-16,Toowoomba,289.43,99.2
+-15,Toowoomba,233.83,80.1
+-14,Toowoomba,300.94,103.1
+-13,Toowoomba,313.86,107.5
+-12,Toowoomba,286.2,98.1
+-11,Toowoomba,288.38,98.8
+-10,Toowoomba,282.38,96.8
+-9,Toowoomba,331.73,113.7
+-8,Toowoomba,259.25,88.8
+-7,Toowoomba,284.95,97.6
+-6,Toowoomba,284.28,97.4
+-5,Toowoomba,325.88,111.7
+-4,Toowoomba,290.57,99.6
+-3,Toowoomba,307.4,105.3
+-2,Toowoomba,287.76,98.6
+-1,Toowoomba,278.3,95.4
+0,Toowoomba,259.31,88.9
+1,Toowoomba,284.58,97.5
+2,Toowoomba,224.08,76.8
+3,Toowoomba,294.72,101.0
+4,Toowoomba,278.07,95.3
+5,Toowoomba,217.24,74.4
+6,Toowoomba,252.81,86.6
+7,Toowoomba,251.5,86.2
+8,Toowoomba,243.38,83.4
+9,Toowoomba,256.18,87.8
+10,Toowoomba,259.07,88.8
+11,Toowoomba,237.97,81.5
+12,Toowoomba,259.48,88.9
+13,Toowoomba,265.36,90.9
+14,Toowoomba,260.65,89.3
+15,Toowoomba,298.93,102.4
+16,Toowoomba,215.92,74.0
+17,Toowoomba,223.99,76.7
+18,Toowoomba,238.39,81.7
+19,Toowoomba,238.0,81.5
+20,Toowoomba,290.46,99.5
+21,Toowoomba,252.99,86.7
+22,Toowoomba,292.06,100.1
+23,Toowoomba,312.5,107.1
+24,Toowoomba,281.85,96.6
+25,Toowoomba,242.51,83.1

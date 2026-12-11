@@ -1,0 +1,5 @@
+category_id,review_date,product_id,product_name,sales_rows_before_review_in_month,days,sales,rows_without_space
+C01,2025-10-06,P0006,Tiny Spoon Sweet Potato Mash 120g,61,5,161.15,61.0
+C02,2025-11-03,P0019,Meowtown Cat Treats Salmon 60g,26,2,184.86,26.0
+C04,2025-07-07,P0039,Crema Lane Coffee Capsules 10pk,87,6,1540.85,87.0
+C05,2026-04-06,P0049,Beachday Sport SPF50 Spray 150g,38,4,442.21,38.0

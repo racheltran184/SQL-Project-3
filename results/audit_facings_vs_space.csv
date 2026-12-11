@@ -1,0 +1,5 @@
+facings_change,store_products,min_cm_change_pct,max_cm_change_pct,mean_abs_change_pct
+more facings,247,8.5,77.2,31.4
+same facings,242,-9.6,8.7,2.9
+removed,75,,,
+fewer facings,71,-66.7,-13.4,33.0

@@ -1,0 +1,51 @@
+product_id,category_id,brand,product_name,price_group,status
+P0001,C01,Sproutly,Sproutly Apple & Pear Puree 120g,mainstream,existing
+P0002,C01,Sproutly,Sproutly Banana Porridge 6m+ 125g,mainstream,existing
+P0003,C01,Sproutly,Sproutly Veggie Risotto 8m+ 170g,mainstream,existing
+P0004,C01,Tiny Spoon,Tiny Spoon Apple Puree 120g,value,existing
+P0005,C01,Tiny Spoon,Tiny Spoon Rice Cereal 125g,value,existing
+P0006,C01,Tiny Spoon,Tiny Spoon Sweet Potato Mash 120g,value,deleted
+P0007,C01,Nestling Organics,Nestling Organics Mango Quinoa Pouch 120g,premium,existing
+P0008,C01,Nestling Organics,Nestling Organics Beef Casserole 170g,premium,existing
+P0009,C01,Bubba Bites,Bubba Bites Teething Rusks 100g,mainstream,existing
+P0010,C01,Nestling Organics,Nestling Organics Berry Oat Pouch 120g,premium,new
+P0011,C02,Kitbury,Kitbury Dry Cat Food 1.5kg,mainstream,existing
+P0012,C02,Kitbury,Kitbury Wet Cat Food Tuna 12x85g,mainstream,existing
+P0013,C02,Kitbury,Kitbury Dry Cat Food Senior 1.5kg,mainstream,existing
+P0014,C02,Whiskerly,Whiskerly Dry Cat Food 2kg,value,existing
+P0015,C02,Whiskerly,Whiskerly Wet Cat Food Chicken 12x85g,value,existing
+P0016,C02,Purr Royale,Purr Royale Grain Free Dry 1.2kg,premium,existing
+P0017,C02,Purr Royale,Purr Royale Gourmet Pate 6x85g,premium,existing
+P0018,C02,Meowtown,Meowtown Kitten Dry 1kg,mainstream,existing
+P0019,C02,Meowtown,Meowtown Cat Treats Salmon 60g,mainstream,deleted
+P0020,C02,Purr Royale,Purr Royale Wet Pouch Salmon 12x85g,premium,new
+P0021,C03,Polar Scoop,Polar Scoop Vanilla 2L,value,existing
+P0022,C03,Polar Scoop,Polar Scoop Chocolate 2L,value,existing
+P0023,C03,Polar Scoop,Polar Scoop Neapolitan 2L,value,deleted
+P0024,C03,Coastal Creamery,Coastal Creamery Salted Caramel 1L,mainstream,existing
+P0025,C03,Coastal Creamery,Coastal Creamery Vanilla Bean 1L,mainstream,existing
+P0026,C03,Coastal Creamery,Coastal Creamery Choc Sticks 4pk,mainstream,existing
+P0027,C03,Gelato Lane,Gelato Lane Pistachio 500ml,premium,existing
+P0028,C03,Gelato Lane,Gelato Lane Mango Sorbet 500ml,premium,existing
+P0029,C03,Frostline,Frostline Ice Blocks Mixed 10pk,value,existing
+P0030,C03,Gelato Lane,Gelato Lane Hazelnut 500ml,premium,new
+P0031,C04,Ridgeback Roasters,Ridgeback Roasters Espresso Beans 1kg,premium,existing
+P0032,C04,Ridgeback Roasters,Ridgeback Roasters Ground Coffee 200g,premium,existing
+P0033,C04,Morning Ritual,Morning Ritual Instant Coffee 200g,mainstream,existing
+P0034,C04,Morning Ritual,Morning Ritual Instant Coffee 400g,mainstream,existing
+P0035,C04,Morning Ritual,Morning Ritual Coffee Capsules 20pk,mainstream,existing
+P0036,C04,Brewly,Brewly Instant Coffee 150g,value,existing
+P0037,C04,Brewly,Brewly Coffee Mix 3-in-1 20pk,value,existing
+P0038,C04,Crema Lane,Crema Lane Barista Beans 500g,mainstream,existing
+P0039,C04,Crema Lane,Crema Lane Coffee Capsules 10pk,mainstream,deleted
+P0040,C04,Ridgeback Roasters,Ridgeback Roasters Cold Brew Concentrate 500ml,premium,new
+P0041,C05,Shoreline,Shoreline SPF50+ Lotion 200ml,mainstream,existing
+P0042,C05,Shoreline,Shoreline SPF50+ Spray 175g,mainstream,existing
+P0043,C05,Shoreline,Shoreline Kids SPF50+ Lotion 200ml,mainstream,existing
+P0044,C05,Beachday,Beachday SPF30 Lotion 500ml,value,existing
+P0045,C05,Beachday,Beachday SPF50 Lotion 250ml,value,existing
+P0046,C05,Solace,Solace Face SPF50 Fluid 50ml,premium,existing
+P0047,C05,Solace,Solace Tinted SPF50 50ml,premium,existing
+P0048,C05,Little Sunbeam,Little Sunbeam Kids Roll-On SPF50 50ml,mainstream,existing
+P0049,C05,Beachday,Beachday Sport SPF50 Spray 150g,value,deleted
+P0050,C05,Solace,Solace Mineral SPF50 Stick 15g,premium,new

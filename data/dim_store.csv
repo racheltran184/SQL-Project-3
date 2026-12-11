@@ -1,0 +1,16 @@
+store_id,store_name,state,store_group
+001,Parramatta,nsw,base
+002,Chatswood,nsw,premium
+003,Penrith,nsw,budget
+004,Bondi Junction,nsw,premium
+005,Box Hill,vic,base
+006,Footscray,vic,budget
+007,Frankston,vic,budget
+008,Geelong West,vic,base
+009,Chermside,qld,base
+010,Carindale,qld,premium
+011,Toowoomba,qld,budget
+012,Joondalup,wa,budget
+013,Fremantle,wa,base
+014,Glenelg,sa,premium
+015,Sandy Bay,tas,base
